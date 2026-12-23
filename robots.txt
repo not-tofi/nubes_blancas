@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nubesblancas.site/sitemap.xml
+Sitemap: https://not-tofi.github.io/nubes_blancas/sitemap.xml

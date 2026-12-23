@@ -9,7 +9,6 @@ Sitio estático responsive para GitHub Pages.
 - `assets/css/`: estilos compartidos.
 - `assets/js/`: comportamiento compartido.
 - `assets/images/`: imágenes y fondos.
-- `CNAME`: dominio personalizado `nubesblancas.site`.
 - `.nojekyll`: evita procesamiento Jekyll en GitHub Pages.
 
 ## Publicación en GitHub Pages
@@ -18,12 +17,8 @@ Sitio estático responsive para GitHub Pages.
 2. En GitHub, abrir **Settings > Pages**.
 3. Seleccionar **Deploy from a branch**.
 4. Elegir `main` y carpeta `/ (root)`.
-5. Mantener el archivo `CNAME` con el dominio personalizado.
+5. Abrir la URL `https://not-tofi.github.io/nubes_blancas/`.
 
-## Dominio personalizado
+## Dominio personalizado futuro
 
-El archivo `CNAME` contiene `nubesblancas.site`. El dominio debe apuntar a GitHub Pages desde el proveedor DNS.
-
-- Para el dominio raíz `nubesblancas.site`, configurar los registros A de GitHub Pages.
-- Para `www.nubesblancas.site`, configurar un CNAME hacia `not-tofi.github.io`.
-- Después de cambiar DNS, esperar la propagación y habilitar HTTPS en GitHub Pages.
+Cuando tengas el dominio, crear un archivo `CNAME` con el dominio exacto y configurar el DNS del proveedor. Hasta entonces, no agregar `CNAME` para que la URL estándar de GitHub Pages siga funcionando.
