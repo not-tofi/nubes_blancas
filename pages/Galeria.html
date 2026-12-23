@@ -1,17 +1,18 @@
+
+
 <!DOCTYPE html>  
 <html lang="es">  
 <head>  
   <meta charset="UTF-8" />  
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>  
-  <title>champaqui - Nubes Blancas</title>  
+  <title>Quienes somos - Nubes Blancas</title>  
   <!-- Google Fonts -->  
   <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Pacifico&display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Pacifico&display=swap" rel="stylesheet"> 
   <style>  
 
-
     body {
- background-image: url('imagenes/fondo_de_nube_blanca.jpeg');
+ background-image: url('../assets/images/fondo_de_nube_blanca.jpeg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -69,25 +70,7 @@ main,header,img,.separador .contenedor {
 /* Título centrado con margen superior para enfatizar */
 
 
-h2{
-        position: relative;
-      z-index: 1;
-    color:#a365e9;
-}
-h1{
-        position: relative;
-      z-index: 1;
-    color:
-    #88ff63;
-}
-h3{
-        position: relative;
-      z-index: 1;
-  display: inline-block;      /* para que los efectos de sombra se apliquen al texto */
-  color: #ffffff;               /* color de letra original */
-  font-family: inherit;
-  font-size: 1.2rem;
-    }
+/* Espacio adicional entre bloques si necesitas separar entre contenido */
 
 /* Separador horizontal que actúa como marco entre el h1 y el contenido */
 .separador {
@@ -114,7 +97,6 @@ h3{
 
     .intro{  
       font-family: 'Pacifico', cursive;  
-      color: #9782f3;  
       text-align: center;
       
     }  
@@ -163,7 +145,7 @@ border-radius: 50%;
 display: inline-block;
 width: 50px;
 height: 50px;
-background-image: url('imagenes/logo_de_empresa_nube_blanca.jpeg');
+background-image: url('../assets/images/logo_de_empresa_nube_blanca.jpeg');
 background-size: contain;
 background-repeat: no-repeat;
 background-position: center;
@@ -192,25 +174,108 @@ transition: transform 0.6s ease;
 .menu-lateral.open {
   transform: translateX(0);
 }
-
-.ul{
-  color: #ffffff;
-  font-size: 1rem;
-  line-height: 1.6;
-  list-style-type: disc;
-  padding-left: 20px;
-  margin-bottom: 20px;
-  position: relative;
+    section {  
+      margin-top: 50px;  
+      padding: 10px;  
+      background-color: var(--color-fondo);  
+      color: #9782f3; 
+      border-radius: 2px;  
+        position: relative;
   z-index: 1;
-  
+    }  
+       .footer-estilo {
+  border: 3px solid #caac01; /* color del borde */
+  background-color: #01004e; /* color de fondo, por ejemplo */
+  padding: 20px; /* espaciado interno */
+  border-radius: 100px; /* bordes redondeados */
+ /* color del texto */
+  margin-top: 30px;
+    position: relative;
+  z-index: 1;
+    }
+    h2 {  
+      color: var(--color-acento);  
+      font-family: 'Pacifico', cursive;  
+      border-bottom: 2px solid var(--color-acento);  
+      padding-bottom: 5px;  
+        position: relative;
+  z-index: 1;
+    }  
+    p {  
+      color: #ffffff; 
+        position: relative;
+  z-index: 1; 
+    }  
+    a {  
+      color: var(--color-hover);  
+      text-decoration: none;  
+      font-weight: bold;  
+      transition: color 0.3s;  
+        position: relative;
+  z-index: 1;
+    }  
+    a:hover {  
+      color: #ff6600;  
+        position: relative;
+  z-index: 1;
+    }  
+    ul {  
+      color: #b3ff00;  
+      list-style-type: disc;  
+      padding-left: 20px;  
+        position: relative;
+  z-index: 1;
+    }  
+     /* Imagen de perfil */  
+    /* Imagen de hobby */  
+.galeria-img {  
+  border-radius: 15px;  
+  margin-top: 10px;
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  text-align: center; /* centra la imagen dentro del figure */
+    position: relative;
+  z-index: 1;
 }
-/* Ejemplo de estilos (agrega en tu CSS existente) */
+.galeria {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  justify-content: center; /* centra horizontalmente a todos los elementos hijos */
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 100px ;
+    position: relative;
+  z-index: 1;
+}
+    .galeria figure{ 
+      flex: 1 1 30%;  
+      background: 200px;  
+      padding: 80px;  
+      border-radius: 2px ;
+      text-align: 200px;  
+        position: relative;
+  z-index: 1;
+    }
+    .galeria figure img{
+      width: 700px;
+      padding: 20px;   
+      height: auto; 
+        position: relative;
+  z-index: 1; 
+    }  
+    /* Ejemplo de estilos (agrega en tu CSS existente) */
 #opciones-salidas[hidden] { display: none; }
 #opciones-salidas:not([hidden]) { display: block; }
 
-</style>
-<body>
-    <div class="overlay"></div>
+
+
+  </style>
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+  <body>
+        <div class="overlay"></div>
     <div id="page-wrap"></div>
 
   <!-- Botón para abrir el menú lateral -->
@@ -222,7 +287,7 @@ transition: transform 0.6s ease;
   style="border: none; padding: 10px 15px; border-radius: 8px;">  
   <span class="opcion" aria-label="nombre de boton"></span>  
   <span class="logoo" aria-label="Logo dentro del botón"></span>
-  <p style="color: #0075a3;">menu</p> 
+  <p style="color: #0075a3;">menu</p>
 </button>  
 
 <nav  
@@ -234,7 +299,7 @@ transition: transform 0.6s ease;
 >  
   <!-- Resto del menú -->  
   <ul class="menu-list" style="list-style: none; padding: 0; margin: 0;">  
-    <li><a href="index.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Quienes somos</a></li>  
+    <li><a href="../index.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Quienes somos</a></li>  
     <li><a href="Galeria.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Galería</a></li>  
     <li><a href="contacto.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Contacto</a></li>  
 
@@ -245,19 +310,19 @@ transition: transform 0.6s ease;
     id="btn-salidas"
     aria-expanded="false"
     aria-controls="opciones-salidas"
-  style="display: block; width: 100%; padding: 10px 12px; text-align: center; background-color: rgba(39, 59, 124, 0.788);  text-decoration: none; color: #9782f3; border-radius: 100%  ;">
+  style="display: block; width: 100%; padding: 10px 12px; text-align: center; background-color: rgba(39, 59, 124, 0.788); text-decoration: none; color: #9782f3; border-radius: 100%  ;">
     Salidas
   </button>
 
   <!-- Opciones de salida (ocultas por defecto) -->
   <div id="opciones-salidas" aria-label="Opciones de salida" hidden style="padding-left: 16px;">
     <!-- Opción A: Champaquí (enlace directo a otra página) -->
-<a href="champaqui.html" onclick="cerrar();" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color: #9782f3;">
+<a href="champaqui.html" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color: #9782f3;">
   Salida para Champaquí
 </a>
 
     <!-- Opción B: Los Gigantes (enlace directo a otra página) -->
-<a href="los_gigante.html" onclick="cerrar();" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color: #9782f3;">
+<a href="los_gigante.html" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color:#9782f3;">
   Salida para Los Gigantes
 </a>
   </div>
@@ -269,9 +334,7 @@ transition: transform 0.6s ease;
   </div>  
   <!-- Secciones dentro de la misma página (anclas) -->  
  <!-- Sección: Salida para Champaquí -->
-</nav>  
-
-
+</nav> 
 
 <script>
 (function () {
@@ -417,84 +480,70 @@ transition: transform 0.6s ease;
   };
 })();
 </script>
+<script src="../assets/js/site.js"></script>
 
+   
 <header class="site-header">
-  <div class="logo-container"> 
-    <img src="imagenes/logo_de_empresa_nube_blanca.jpeg" alt="Logo de la empresa" class="logo"> 
- </div>
+  <div class="logo-container"> <img src="../assets/images/logo_de_empresa_nube_blanca.jpeg" alt="Logo de la empresa" class="logo"> 
+    </div>
 </header>
+  
+  <section  id="galeria" class="galeria-seccion">  
 
-  <h1>Mogote Express</h1>  
+  <h2>Galería de Imágenes</h2>
+  <div class="galeria">
 
-  <section aria-labelledby="detalles-trekking">  
-    <h2 id="detalles-trekking">Detalles</h2>  
-    <ul class="ul">  
-      <li><strong>Lugar</strong>: Los Gigantes – Cerro Mogote (Córdoba, Argentina)</li>  
-      <li><strong>Duración</strong>: 1 día</li>  
-      <li><strong>Modalidad</strong>: Trekking</li>  
-      <li><strong>Dificultad Técnica</strong>: fácil</li>  
-      <li><strong>Exigencia Física</strong>: media</li>  
-    </ul>  
-  </section>  
+    <figure>
+      <img class="galeria-img" src="../assets/images/champaqui01.jpeg" alt="Caminata Champaquí clásico">
+      <figcaption>Champaquí</figcaption>
+    </figure>
+    <figure>
+      <img class="galeria-img" src="../assets/images/champaqui02.jpeg" alt="Caminata Champaquí clásico">
+      <figcaption>Champaquí</figcaption>
+    </figure>
+    <figure>
+      <img class="galeria-img" src="../assets/images/champaqui03.jpeg" alt="Caminata Champaquí clásico">
+      <figcaption>Champaquí</figcaption>
+    </figure>
+    <figure>
+      <img class="galeria-img" src="../assets/images/champaqui04.jpeg" alt="Caminata Champaquí clásico">
+      <figcaption>Champaquí</figcaption>
+    </figure>
+    <figure>
+      <img class="galeria-img" src="../assets/images/champaqui05.jpeg" alt="Caminata Champaquí clásico">
+      <figcaption>Champaquí</figcaption>
+    </figure>
+    <figure>
+      <img class="galeria-img" src="../assets/images/los_gigantes.jpeg" alt="Caminata Los Gigantes">
+      <figcaption>Los Gigantes</figcaption>
+    </figure>
+    <figure>
+      <img class="galeria-img" src="../assets/images/los_gigantes1.jpeg" alt="Caminata Los Gigantes">
+      <figcaption>Los Gigantes</figcaption>
+    </figure>
+    <figure>
+      <img class="galeria-img" src="../assets/images/los_gigantes2.jpeg" alt="Caminata Los Gigantes">
+      <figcaption>Los Gigantes</figcaption>
+    </figure>
+    <figure>
+      <img class="galeria-img" src="../assets/images/los_gigantes3.jpeg" alt="Caminata Los Gigantes">
+      <figcaption>Los Gigantes</figcaption>
+    </figure>
+    <figure>
+      <img class="galeria-img" src="../assets/images/los_gigantes4.jpeg" alt="Caminata Los Gigantes">
+      <figcaption>Los Gigantes</figcaption>
+    </figure>
+    <figure>
+      <img class="galeria-img" src="../assets/images/los_gigantes5.jpeg" alt="Caminata Los Gigantes">
+      <figcaption>Los Gigantes</figcaption>
+    </figure>
+    <figure>
+      <img class="galeria-img" src="../assets/images/los_gigantes6.jpeg" alt="Caminata Los Gigantes">
+      <figcaption>Los Gigantes</figcaption>
+    </figure>
 
-  <section aria-labelledby="itinerario-trekking">  
-    <h2 id="itinerario-trekking">Itinerario</h2>  
-  <ul class="ul"> 
-      <li>Encuentro en Casas Nuevas 09:00 hs.</li>  
-      <li>Ascenso por la senda cuesta de perro hasta la cima del Cerro Mogote.</li>  
-      <li>Trekking total aproximado: 12 km ida y vuelta.</li>  
-      <li>Breve parada en la cumbre para disfrutar del paisaje y tomar fotografías.</li>  
-      <li>Descenso por la misma senda hasta el punto de inicio, finalizando la actividad alrededor de las 17:00 hs.</li>  
-    </ul>  
-  </section>  
 
-  <section aria-labelledby="servicios-incluidos">  
-    <h2 id="servicios-incluidos">Servicios Incluidos</h2>  
-  <ul class="ul">       
-      <li>Equipo de seguridad completo: contamos con cuerdas y materiales necesarios para el ascenso al Mogote, por si fueran requeridos en algún tramo.</li>  
-      <li>Guía profesional durante toda la actividad.</li>  
-      <li>Incluye picada serrana que se compartirá en cumbre si hay un clima adecuado. No incluye traslado.</li>  
-      <li>Los gigantes cumbre en mogote y cajones de achala.</li>  
-    </ul>  
-  </section>  
-
-  <section aria-labelledby="dias-trekking">  
-    <h2 id="dias-trekking">Día 1</h2>  
-    <h3>Ascenso por sendero Cuesta del perro y Cumbre del Mogote</h3>  
-    <ul class="ul"> 
-      <li>Encuentro en Casa Nuevas a las 09:00 hs.</li>  
-      <li>Ascenso por el sendero Cuesta del perro hasta llegar a la base del mogote donde armaremos campamento.</li>  
-      <li>Trekking aproximado: 6–7 km hasta campamento.</li>  
-      <li>Por la tarde, salida hacia la cumbre del Mogote para disfrutar del atardecer y las vistas panorámicas.</li>  
-      <li>Finalización de la actividad del día: 18:00 hs aprox.</li>  
-      <li>Regreso al área de acampe, donde cenaremos un guiso.</li>  
-    </ul>  
-  </section>  
-
-  <section aria-labelledby="dias-trekking-dia2">  
-    <h2>Día 2</h2>  
-    <h3>Trekking hasta Los Cajones de Achala y regreso por sendero norte</h3>  
-      <ul class="ul"> 
-      <li>Desayuno en el campamento.</li>  
-      <li>Salida hacia Los Cajones, recorriendo parte del entorno de Los Gigantes.</li>  
-      <li>Descenso por la sendero norte hasta Casa Nuevas, punto de inicio.</li>  
-      <li>Trekking total aproximado del día: 11 km ida y vuelta.</li>  
-      <li>Finalización de la actividad alrededor de las 17:00 hs.</li>  
-    </ul>  
-  </section>  
-
-  <section aria-labelledby="servicios-incluidos-2">  
-    <h2 id="servicios-incluidos-2">Servicios Incluidos (continuación)</h2>  
-      <ul class="ul"> 
-      <li>Equipo de seguridad completo: cuerdas y materiales necesarios para el ascenso al Mogote, si fueran requeridos.</li>  
-      <li>Equipo de cocina y cena para el campamento.</li>  
-      <li>Guía profesional durante toda la actividad.</li>  
-    </ul>  
-  </section>  
-
-  <section aria-labelledby="no-incluye">  
- 
+  </div>
+</section>
 </body>
-</header>
-<footer><p>Copyright 2025 Emir Alcorta
-Todos los derechos reservados.</p></footer>
+<footer> <p style="color: #000000;">Copyright 2025 Emir Alcorta Todos los derechos reservados.</p> </footer>

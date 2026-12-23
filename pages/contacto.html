@@ -3,14 +3,13 @@
 <head>  
   <meta charset="UTF-8" />  
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>  
-  <title>champaqui - Nubes Blancas</title>  
+  <title>Contacto - Nubes Blancas</title>
   <!-- Google Fonts -->  
-  <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Pacifico&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Pacifico&display=swap" rel="stylesheet"> 
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
   <style>  
 
         body {
- background-image: url('imagenes/fondo_de_nube_blanca.jpeg');
+ background-image: url('../assets/images/fondo_de_nube_blanca.jpeg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -30,7 +29,7 @@
 
     /* Estructura y encabezado  
     header h1 {  
-    font-family: 'Pacifico', cursive;  
+    font-family: "Roboto", Arial, sans-serif;
     color: #f3f9ff;  
     margin: center;
     padding: center;
@@ -62,7 +61,7 @@ height: 300px;
       margin-bottom: 20px;
       font-size: 2.5rem;
       line-height: 1.2;
-      font-family: 'Pacifico', Georgia, 'Times New Roman', Times, serif;
+      font-family: "Roboto", Arial, sans-serif;
       position: relative;
       z-index: 1;
  }  
@@ -180,7 +179,7 @@ main,header,img,.separador .contenedor {
 }
 
     .intro{  
-      font-family: 'Pacifico', cursive;  
+      font-family: "Roboto", Arial, sans-serif;
       color: #9782f3;  
       text-align: center;
       
@@ -215,7 +214,7 @@ border-radius: 50%;
 display: inline-block;
 width: 50px;
 height: 50px;
-background-image: url('imagenes/logo_de_empresa_nube_blanca.jpeg');
+background-image: url('../assets/images/logo_de_empresa_nube_blanca.jpeg');
 background-size: contain;
 background-repeat: no-repeat;
 background-position: center;
@@ -267,7 +266,8 @@ transition: transform 0.6s ease;
 
 
 
-</style> 
+</style>
+<link rel="stylesheet" href="../assets/css/responsive.css">
 <body>
 
     <div class="overlay"></div>
@@ -293,7 +293,7 @@ transition: transform 0.6s ease;
 >  
   <!-- Resto del menú -->  
   <ul class="menu-list" style="list-style: none; padding: 0; margin: 0;">  
-    <li><a href="index.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Quienes somos</a></li>  
+    <li><a href="../index.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Quienes somos</a></li>  
     <li><a href="Galeria.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Galería</a></li>  
     <li><a href="contacto.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Contacto</a></li>  
 
@@ -311,12 +311,12 @@ transition: transform 0.6s ease;
   <!-- Opciones de salida (ocultas por defecto) -->
   <div id="opciones-salidas" aria-label="Opciones de salida" hidden style="padding-left: 16px;">
     <!-- Opción A: Champaquí (enlace directo a otra página) -->
-<a href="champaqui.html" onclick="cerrar();" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color: #9782f3;">
+<a href="champaqui.html" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color: #9782f3;">
   Salida para Champaquí
 </a>
 
     <!-- Opción B: Los Gigantes (enlace directo a otra página) -->
-<a href="los_gigante.html" onclick="cerrar();" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color: #9782f3;">
+<a href="los_gigante.html" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color: #9782f3;">
   Salida para Los Gigantes
 </a>
   </div>
@@ -474,44 +474,37 @@ transition: transform 0.6s ease;
   };
 })();
 </script>
+<script src="../assets/js/site.js"></script>
 
 <header class="site-header">
-  <div class="logo-container"> <img src="imagenes/logo_de_empresa_nube_blanca.jpeg" alt="Logo de la empresa" class="logo"> 
+  <div class="logo-container"> <img src="../assets/images/logo_de_empresa_nube_blanca.jpeg" alt="Logo de la empresa" class="logo"> 
     </div>
 </header>
 
 
-<main class="contenedor">
+<main class="contenedor contacto-page">
+  <section class="intro contacto-intro">
+    <span class="contacto-eyebrow">Estamos para ayudarte</span>
+    <h1 class="titulo-seccion">Contactanos</h1>
+    <p>Elegí el canal que prefieras. Te respondemos para coordinar caminatas, consultas y reservas.</p>
 
+    <div class="contacto-actions">
+      <a href="mailto:bautistabringiotti@gmail.com" class="contacto-link">
+        <span class="contacto-icon" aria-hidden="true">@</span>
+        <span><strong>Enviar un correo</strong><small>bautistabringiotti@gmail.com</small></span>
+      </a>
 
-  <section class="intro">
-        <h1 class="titulo-seccion">contactanos</h1>
-          
-  <a href="mailto:bautistabringiotti@gmail.com">bautistabringiotti@gmail.com</a>
+      <a href="https://www.instagram.com/nubes_blancass_" target="_blank" rel="noopener" class="contacto-link">
+        <span class="contacto-icon" aria-hidden="true">IG</span>
+        <span><strong>Seguinos en Instagram</strong><small>@nubes_blancass_</small></span>
+      </a>
 
-
-      <hr class="separador" aria-label="Separador entre título y contenido" />
-        <a
-      href="https://www.instagram.com/nubes_blancass_"
-      target="_blank"
-      rel="noopener"
-      class="btn-instagram"
-      aria-label="Ir a Instagram"
-    >
-      Síguenos en Instagram
-</a>
-    </section>
-
-  <section class="intro">
-      <hr class="separador" aria-label="Separador entre título y contenido" />
-    <a href="https://wa.me/5492901613610" target="_blank"
-      target="_blank"
-      rel="noopener"
-      class="btn-instagram"
-      aria-label="Ir a Instagram">
-  contactanos por WhatsApp
-</a>
-    </section>
+      <a href="https://wa.me/5492901613610" target="_blank" rel="noopener" class="contacto-link">
+        <span class="contacto-icon" aria-hidden="true">WA</span>
+        <span><strong>Escribinos por WhatsApp</strong><small>Coordiná tu próxima salida</small></span>
+      </a>
+    </div>
+  </section>
 </main>
 
 <footer><p>Copyright 2025 Emir Alcorta

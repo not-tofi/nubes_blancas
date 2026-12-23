@@ -1,18 +1,16 @@
-
-
 <!DOCTYPE html>  
 <html lang="es">  
 <head>  
   <meta charset="UTF-8" />  
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>  
-  <title>Quienes somos - Nubes Blancas</title>  
+  <title>champaqui - Nubes Blancas</title>  
   <!-- Google Fonts -->  
   <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Pacifico&display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Pacifico&display=swap" rel="stylesheet"> 
   <style>  
 
-    body {
- background-image: url('imagenes/fondo_de_nube_blanca.jpeg');
+        body {
+ background-image: url('../assets/images/fondo_de_nube_blanca.jpeg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -20,7 +18,95 @@
   margin: 0;
   min-height: 100vh;
   position: relative;
+        }
+    header {   
+    padding: 1px;  
+    display: flex;  
+    justify-content: space-between;  
+    align-items: center; 
+    height: 600px;
+    background-color: var(--color-fuerte); 
+    } 
+
+
+
+.contenedor {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  min-height: 70vh;
+  justify-content: flex-end; 
+}
+
+/* Título centrado con margen superior para enfatizar */
+
+       .titulo-seccion{
+      text-align: center;
+      color: #f3f9ff;
+      color: var(--color-acento);  
+      margin-top: 40px;
+      margin-bottom: 20px;
+      font-size: 2.5rem;
+      line-height: 1.2;
+      font-family: 'Pacifico', Georgia, 'Times New Roman', Times, serif;
+      position: relative;
+      z-index: 1;
+ }  
+/* Espacio adicional entre bloques si necesitas separar entre contenido */
+/* Separador horizontal que actúa como marco entre el h1 y el contenido */
+.separador {
+  width:100%;
+margin-left: 0%;
+  max-width: 500px;
+  height: 2px;
+  margin: 10px auto 40px 10px; /* centra la línea y le da espacio inferior */
+  border: none;
+  background: #0366f0; /* color gris neutro; ajusta a tu paleta */
+  border-radius: 2px;
+}
+
+/* Secciones separadas para claridad */
+.intro,
+.diferencia {
+  margin-bottom: 20px;
+}
+
+
+/* Opcional: estilizar párrafos dentro de las secciones para mejor legibilidad */
+.intro p,
+.diferencia p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #006aff;
+}
+
+
+:root {
+  --ancho-panel: 230px; /* ancho del panel lateral */
+}
+
+h2{
+        position: relative;
+      z-index: 1;
+    color:#a365e9;
+}
+h1{
+        position: relative;
+      z-index: 1;
+    color:
+    #88ff63;
+}
+h3{
+  position: relative;
+  z-index: 1;
+  display: inline-block;      /* para que los efectos de sombra se apliquen al texto */
+  color: #ffffff;               /* color de letra original */
+  font-family: inherit;
+  font-size: 1.2rem;
     }
+
     .overlay {
   position: fixed;      /* cubre toda la ventana sin afectar el flujo */
   top: 0;
@@ -37,84 +123,18 @@ main,header,img,.separador .contenedor {
   position: relative;
   z-index: 1;
 }
-    header {   
-    padding: 1px;  
-    display: flex;  
-    justify-content: space-between;  
-    align-items: center; 
-    height: 600px;
-    background-color: var(--color-fuerte); 
-    } 
-    /* Estructura y encabezado  
-    header h1 {  
-    font-family: 'Pacifico', cursive;  
-    color: #f3f9ff;  
-    margin: center;
-    padding: center;
-    }
 
-}*/ 
-/* Contenedor principal para centrar el título y separar secciones */
-.contenedor {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 0 16px;
-  display: flex;
-  flex-direction: column;
-  /* Altura ficticia para demostrar el borde inferior; ajusta según tu diseño real */
-  min-height: 70vh;
-  justify-content: flex-end; /* Empuja el contenido hacia el borde inferior del contenedor */
-}
-
-
-/* Título centrado con margen superior para enfatizar */
-
-
-/* Espacio adicional entre bloques si necesitas separar entre contenido */
-
-/* Separador horizontal que actúa como marco entre el h1 y el contenido */
-.separador {
-  width: 100%;
-  max-width: 600px;
-  height: 2px;
-  margin: 0 auto 40px auto; /* centra la línea y le da espacio inferior */
-  border: none;
-  background: #fafcff; /* color gris neutro; ajusta a tu paleta */
-  border-radius: 2px;
-}
-
-/* Secciones separadas para claridad */
-
-
-/* Opcional: estilizar párrafos dentro de las secciones para mejor legibilidad */
 .intro p{
   font-size: 1rem;
   line-height: 1.6;
   color: #ffffff;
   position: relative;
   z-index: 1;
+  
 }
 
-    .intro{  
-      font-family: 'Pacifico', cursive;  
-      text-align: center;
-      
-    }  
 
-
-   .titulo-seccion{
-      text-align: center;
-      color: #f3f9ff;
-      color: var(--color-acento);  
-      margin-top: 40px;
-      margin-bottom: 20px;
-      font-size: 2.5rem;
-      line-height: 1.2;
-      font-family: 'Pacifico', Georgia, 'Times New Roman', Times, serif;
-      position: relative;
-      z-index: 1;
- }  
- 
+    
 
      /* Imagen de perfil */  
 .logo-container {
@@ -145,16 +165,12 @@ border-radius: 50%;
 display: inline-block;
 width: 50px;
 height: 50px;
-background-image: url('imagenes/logo_de_empresa_nube_blanca.jpeg');
+background-image: url('../assets/images/logo_de_empresa_nube_blanca.jpeg');
 background-size: contain;
 background-repeat: no-repeat;
 background-position: center;
 transform-origin: center center;
 transition: transform 0.6s ease;
-}
-
-:root {
-  --ancho-panel: 230px; /* ancho del panel lateral */
 }
 
 /* Panel lateral deslizante */
@@ -174,107 +190,17 @@ transition: transform 0.6s ease;
 .menu-lateral.open {
   transform: translateX(0);
 }
-    section {  
-      margin-top: 50px;  
-      padding: 10px;  
-      background-color: var(--color-fondo);  
-      color: #9782f3; 
-      border-radius: 2px;  
-        position: relative;
-  z-index: 1;
-    }  
-       .footer-estilo {
-  border: 3px solid #caac01; /* color del borde */
-  background-color: #01004e; /* color de fondo, por ejemplo */
-  padding: 20px; /* espaciado interno */
-  border-radius: 100px; /* bordes redondeados */
- /* color del texto */
-  margin-top: 30px;
-    position: relative;
-  z-index: 1;
-    }
-    h2 {  
-      color: var(--color-acento);  
-      font-family: 'Pacifico', cursive;  
-      border-bottom: 2px solid var(--color-acento);  
-      padding-bottom: 5px;  
-        position: relative;
-  z-index: 1;
-    }  
-    p {  
-      color: #ffffff; 
-        position: relative;
-  z-index: 1; 
-    }  
-    a {  
-      color: var(--color-hover);  
-      text-decoration: none;  
-      font-weight: bold;  
-      transition: color 0.3s;  
-        position: relative;
-  z-index: 1;
-    }  
-    a:hover {  
-      color: #ff6600;  
-        position: relative;
-  z-index: 1;
-    }  
-    ul {  
-      color: #b3ff00;  
-      list-style-type: disc;  
-      padding-left: 20px;  
-        position: relative;
-  z-index: 1;
-    }  
-     /* Imagen de perfil */  
-    /* Imagen de hobby */  
-.galeria-img {  
-  border-radius: 15px;  
-  margin-top: 10px;
-  max-width: 100%;
-  width: 100%;
-  height: auto;
-  margin: 0 auto;
-  text-align: center; /* centra la imagen dentro del figure */
-    position: relative;
-  z-index: 1;
-}
-.galeria {
-  display: flex;
-  gap: 10px;
-  margin-top: 10px;
-  justify-content: center; /* centra horizontalmente a todos los elementos hijos */
-  align-items: center;
-  flex-wrap: wrap;
-  padding: 100px ;
-    position: relative;
-  z-index: 1;
-}
-    .galeria figure{ 
-      flex: 1 1 30%;  
-      background: 200px;  
-      padding: 80px;  
-      border-radius: 2px ;
-      text-align: 200px;  
-        position: relative;
-  z-index: 1;
-    }
-    .galeria figure img{
-      width: 700px;
-      padding: 20px;   
-      height: auto; 
-        position: relative;
-  z-index: 1; 
-    }  
-    /* Ejemplo de estilos (agrega en tu CSS existente) */
+/* Ejemplo de estilos (agrega en tu CSS existente) */
 #opciones-salidas[hidden] { display: none; }
 #opciones-salidas:not([hidden]) { display: block; }
 
 
 
-  </style>
-  <body>
-        <div class="overlay"></div>
+
+</style>
+<link rel="stylesheet" href="../assets/css/responsive.css">
+<body>
+    <div class="overlay"></div>
     <div id="page-wrap"></div>
 
   <!-- Botón para abrir el menú lateral -->
@@ -285,8 +211,8 @@ transition: transform 0.6s ease;
   aria-controls="menu-lateral"  
   style="border: none; padding: 10px 15px; border-radius: 8px;">  
   <span class="opcion" aria-label="nombre de boton"></span>  
-  <span class="logoo" aria-label="Logo dentro del botón"></span>
-  <p style="color: #0075a3;">menu</p>
+  <span class="logoo" aria-label="Logo dentro del botón"></span>  
+  <p style="color:  #0075a3;">menu</p>
 </button>  
 
 <nav  
@@ -296,44 +222,44 @@ transition: transform 0.6s ease;
   aria-hidden="true"  
   hidden  
 >  
+  <!-- Submenú de Salidas (desplegable) -->  
+
   <!-- Resto del menú -->  
   <ul class="menu-list" style="list-style: none; padding: 0; margin: 0;">  
-    <li><a href="index.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Quienes somos</a></li>  
+    <li><a href="../index.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Quienes somos</a></li>  
     <li><a href="Galeria.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Galería</a></li>  
     <li><a href="contacto.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Contacto</a></li>  
-
-      <!-- Submenú de Salidas (desplegable) -->  
-    <div id="sub-menu-salidas" class="sub-menu-salidas" style="display: block; padding: 0px 0px; color:#333; text-decoration: none;">
+  <div id="sub-menu-salidas" class="sub-menu-salidas" style="padding: 0; margin: 0;">
   <button
     type="button"
     id="btn-salidas"
     aria-expanded="false"
     aria-controls="opciones-salidas"
-  style="display: block; width: 100%; padding: 10px 12px; text-align: center; background-color: rgba(39, 59, 124, 0.788); text-decoration: none; color: #9782f3; border-radius: 100%  ;">
+  style="display: block; width: 100%; padding: 10px 12px; text-align: center; background-color: rgba(39, 59, 124, 0.788);  text-decoration: none; color: #9782f3; border-radius: 100%  ;">
     Salidas
   </button>
 
   <!-- Opciones de salida (ocultas por defecto) -->
   <div id="opciones-salidas" aria-label="Opciones de salida" hidden style="padding-left: 16px;">
     <!-- Opción A: Champaquí (enlace directo a otra página) -->
-<a href="champaqui.html" onclick="cerrar();" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color: #9782f3;">
+<a href="champaqui.html" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color: #9782f3;">
   Salida para Champaquí
 </a>
 
     <!-- Opción B: Los Gigantes (enlace directo a otra página) -->
-<a href="los_gigante.html" onclick="cerrar();" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color:#9782f3;">
+<a href="los_gigante.html" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color: #9782f3;">
   Salida para Los Gigantes
 </a>
   </div>
 </div>
-  </ul>
+  </ul>  
   <div class="panel-content" aria-label="Contenido del panel" style="margin-top: 20px;">  
     
     <!-- contenido adicional opcional -->  
   </div>  
   <!-- Secciones dentro de la misma página (anclas) -->  
  <!-- Sección: Salida para Champaquí -->
-</nav> 
+</nav>  
 
 <script>
 (function () {
@@ -479,83 +405,87 @@ transition: transform 0.6s ease;
   };
 })();
 </script>
+<script src="../assets/js/site.js"></script>
 
-   
+
 <header class="site-header">
-  <div class="logo-container"> <img src="imagenes/logo_de_empresa_nube_blanca.jpeg" alt="Logo de la empresa" class="logo"> 
-    </div>
-</header>
-  
-  <section  id="galeria" class="galeria-seccion">  
-
-  <h2>Galería de Imágenes</h2>
-  <div class="galeria">
-
-    <figure>
-      <figcaption><img class="galeria-img" id="champaqui01"src="imagenes/champaqui01.jpeg"></figcaption>
-    </figure>
-
-
-    <figure>
-      <figcaption><img class="galeria-img" id="champaqui02"src="imagenes/champaqui02.jpeg"></figcaption>
-    </figure>
-
-
-    <figure>
-      <figcaption><img class="galeria-img" id="champaqui03"src="imagenes/champaqui03.jpeg"></figcaption>
-    </figure>
-
-
-    <figure>
-      <figcaption><img class="galeria-img" id="champaqui04"src="imagenes/champaqui04.jpeg"></figcaption>
-    </figure>
-
-
-      <figcaption><img class="galeria-img" id="champaqui05"src="imagenes/champaqui05.jpeg"></figcaption>
-    </figure>
-
-
-      <figure>
-      <figcaption><img class="galeria-img" id="champaqui05"src="imagenes/los_gigantes.jpeg"></figcaption>
-    </figure>
-
-
-    
-
-        <figure>
-      <figcaption><img class="galeria-img" id="champaqui05"src="imagenes/los_gigantes1.jpeg"></figcaption>
-    </figure>
-
-
-        <figure>
-      <figcaption><img class="galeria-img" id="champaqui05"src="imagenes/los_gigantes2.jpeg"></figcaption>
-    </figure>
-
-
-
-        <figure>
-      <figcaption><img class="galeria-img" id="champaqui05"src="imagenes/los_gigantes3.jpeg"></figcaption>
-    </figure>
-
-
-
-        <figure>
-      <figcaption><img class="galeria-img" id="champaqui05"src="imagenes/los_gigantes4.jpeg"></figcaption>
-    </figure>
-
-
-
-        <figure>
-      <figcaption><img class="galeria-img" id="champaqui05"src="imagenes/los_gigantes5.jpeg"></figcaption>
-    </figure>
-
-
-        <figure>
-      <figcaption><img class="galeria-img" id="champaqui05"src="imagenes/los_gigantes6.jpeg"></figcaption>
-    </figure>
-
-
+  <div class="logo-container">
+    <img src="../assets/images/logo_de_empresa_nube_blanca.jpeg" alt="Logo de la empresa" class="logo" />
   </div>
-</section>
+</header>
+
+
+<main class="contenedor salida-page">
+  <header class="salida-header">
+    <span class="salida-eyebrow">Trekking de 3 días</span>
+    <h1>Champaquí clásico</h1>
+    <p>Una experiencia completa entre Villa Alpina, el refugio de montaña y la cumbre del Cerro Champaquí.</p>
+  </header>
+
+  <section class="detalle-salida">
+    <h2>Día 1 · Llegada al refugio</h2>
+    <ul>
+      <li>Encuentro en Villa Alpina a las <strong>10:00 hs</strong>.</li>
+      <li>Trekking de <strong>13 km</strong> durante 6–7 horas hasta el refugio a 2.200 msnm.</li>
+      <li>Almuerzo volante durante el sendero.</li>
+      <li>Arribo al refugio entre las <strong>17:00 y 18:00 hs</strong>.</li>
+      <li>Merienda y cena en el refugio.</li>
+    </ul>
+  </section>
+
+  <section class="detalle-salida">
+    <h2>Día 2 · Ascenso a la cumbre</h2>
+    <ul>
+      <li>Desayuno en el refugio y salida temprana.</li>
+      <li>Trekking de <strong>12 km</strong> ida y vuelta hasta la cumbre a 2.790 msnm.</li>
+      <li>Almuerzo en cumbre o en ruta, según las condiciones climáticas.</li>
+      <li>Regreso al refugio, merienda y cena.</li>
+    </ul>
+  </section>
+
+  <section class="detalle-salida">
+    <h2>Día 3 · Regreso a Villa Alpina</h2>
+    <ul>
+      <li>Desayuno en el refugio.</li>
+      <li>Descenso de <strong>13 km</strong> hasta Villa Alpina.</li>
+      <li>Almuerzo volante en marcha.</li>
+      <li>Finalización alrededor de las <strong>15:00 hs</strong>.</li>
+    </ul>
+  </section>
+
+  <section class="detalle-salida">
+    <h2>Servicios incluidos</h2>
+    <ul>
+      <li>Refugio tipo cabaña con baño, duchas y agua caliente las 24 horas.</li>
+      <li>Desayunos y meriendas: té, mate cocido, café, pan y dulce casero.</li>
+      <li>Almuerzo y cena con platos calientes.</li>
+      <li>Dietas especiales sin costo extra: vegetariano, celíaco, entre otras.</li>
+    </ul>
+  </section>
+
+  <section class="detalle-salida">
+    <h2>Valor y reservas</h2>
+    <ul>
+      <li><strong>$300.000</strong>: valor sujeto a cambios. La reserva congela el precio.</li>
+      <li>Porteo de mochilas: <strong>$50.000</strong>.</li>
+      <li>Traslado desde Villa General Belgrano a Villa Alpina: <strong>$45.000 por persona</strong>.</li>
+      <li>Reserva con el <strong>50% del valor</strong> de la excursión. Alias: a definir.</li>
+    </ul>
+  </section>
+
+  <section class="detalle-salida">
+    <h2>Importante</h2>
+    <ul>
+      <li>El total debe estar cancelado al menos <strong>48 horas antes</strong> del inicio.</li>
+      <li>En caso de no presentarse, se retendrá la seña y se evaluará la situación particular.</li>
+      <li>Los gastos por abandono voluntario o forzado serán asumidos por el pasajero.</li>
+    </ul>
+  </section>
+</main>
+
 </body>
-<footer> <p style="color: #000000;">Copyright 2025 Emir Alcorta Todos los derechos reservados.</p> </footer>
+<footer><p>Copyright 2025 Emir Alcorta
+Todos los derechos reservados.</p></footer>
+</head>
+</html>
+

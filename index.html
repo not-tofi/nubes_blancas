@@ -10,7 +10,7 @@
   <style>  
 
     body {
- background-image: url('imagenes/fondo_de_nube_blanca.jpeg');
+ background-image: url('assets/images/fondo_de_nube_blanca.jpeg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -144,7 +144,7 @@ border-radius: 50%;
 display: inline-block;
 width: 50px;
 height: 50px;
-background-image: url('imagenes/logo_de_empresa_nube_blanca.jpeg');
+background-image: url('assets/images/logo_de_empresa_nube_blanca.jpeg');
 background-size: contain;
 background-repeat: no-repeat;
 background-position: center;
@@ -178,7 +178,8 @@ transition: transform 0.6s ease;
 #opciones-salidas:not([hidden]) { display: block; }
 
 
-  </style>  
+  </style>
+  <link rel="stylesheet" href="assets/css/responsive.css">
 </head>  
 <body>
     <div class="overlay"></div>
@@ -205,8 +206,8 @@ transition: transform 0.6s ease;
   <!-- Resto del menú -->  
   <ul class="menu-list" style="list-style: none; padding: 0; margin: 0;">  
     <li><a href="index.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Quienes somos</a></li>  
-    <li><a href="Galeria.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Galería</a></li>  
-    <li><a href="contacto.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Contacto</a></li>  
+    <li><a href="pages/Galeria.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Galería</a></li>
+    <li><a href="pages/contacto.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Contacto</a></li>
 
       <!-- Submenú de Salidas (desplegable) -->  
     <div id="sub-menu-salidas" class="sub-menu-salidas" style="display: block; padding: 0px 0px; color:#333; text-decoration: none;">
@@ -222,12 +223,12 @@ transition: transform 0.6s ease;
   <!-- Opciones de salida (ocultas por defecto) -->
   <div id="opciones-salidas" aria-label="Opciones de salida" hidden style="padding-left: 16px;">
     <!-- Opción A: Champaquí (enlace directo a otra página) -->
-<a href="champaqui.html" onclick="cerrar();" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color: #9782f3;">
+<a href="pages/champaqui.html" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color: #9782f3;">
   Salida para Champaquí
 </a>
 
     <!-- Opción B: Los Gigantes (enlace directo a otra página) -->
-<a href="los_gigante.html" onclick="cerrar();" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color: #9782f3;">
+<a href="pages/los_gigante.html" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color: #9782f3;">
   Salida para Los Gigantes
 </a>
   </div>
@@ -385,9 +386,10 @@ transition: transform 0.6s ease;
   };
 })();
 </script>
+<script src="assets/js/site.js"></script>
 <header class="site-header">
   <div class="logo-container">
-    <img src="imagenes/logo_de_empresa_nube_blanca.jpeg" alt="Logo de la empresa" class="logo" />
+    <img src="assets/images/logo_de_empresa_nube_blanca.jpeg" alt="Logo de la empresa" class="logo" />
   </div>
 </header>
   <nav>

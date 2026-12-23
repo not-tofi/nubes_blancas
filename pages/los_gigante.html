@@ -3,14 +3,15 @@
 <head>  
   <meta charset="UTF-8" />  
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>  
-  <title>champaqui - Nubes Blancas</title>  
+  <title>Los Gigantes - Nubes Blancas</title>
   <!-- Google Fonts -->  
   <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Pacifico&display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Pacifico&display=swap" rel="stylesheet"> 
   <style>  
 
-        body {
- background-image: url('imagenes/fondo_de_nube_blanca.jpeg');
+
+    body {
+ background-image: url('../assets/images/fondo_de_nube_blanca.jpeg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -18,95 +19,7 @@
   margin: 0;
   min-height: 100vh;
   position: relative;
-        }
-    header {   
-    padding: 1px;  
-    display: flex;  
-    justify-content: space-between;  
-    align-items: center; 
-    height: 600px;
-    background-color: var(--color-fuerte); 
-    } 
-
-
-
-.contenedor {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 0 16px;
-  display: flex;
-  flex-direction: column;
-  min-height: 70vh;
-  justify-content: flex-end; 
-}
-
-/* Título centrado con margen superior para enfatizar */
-
-       .titulo-seccion{
-      text-align: center;
-      color: #f3f9ff;
-      color: var(--color-acento);  
-      margin-top: 40px;
-      margin-bottom: 20px;
-      font-size: 2.5rem;
-      line-height: 1.2;
-      font-family: 'Pacifico', Georgia, 'Times New Roman', Times, serif;
-      position: relative;
-      z-index: 1;
- }  
-/* Espacio adicional entre bloques si necesitas separar entre contenido */
-/* Separador horizontal que actúa como marco entre el h1 y el contenido */
-.separador {
-  width:100%;
-margin-left: 0%;
-  max-width: 500px;
-  height: 2px;
-  margin: 10px auto 40px 10px; /* centra la línea y le da espacio inferior */
-  border: none;
-  background: #0366f0; /* color gris neutro; ajusta a tu paleta */
-  border-radius: 2px;
-}
-
-/* Secciones separadas para claridad */
-.intro,
-.diferencia {
-  margin-bottom: 20px;
-}
-
-
-/* Opcional: estilizar párrafos dentro de las secciones para mejor legibilidad */
-.intro p,
-.diferencia p {
-  font-size: 1rem;
-  line-height: 1.6;
-  color: #006aff;
-}
-
-
-:root {
-  --ancho-panel: 230px; /* ancho del panel lateral */
-}
-
-h2{
-        position: relative;
-      z-index: 1;
-    color:#a365e9;
-}
-h1{
-        position: relative;
-      z-index: 1;
-    color:
-    #88ff63;
-}
-h3{
-  position: relative;
-  z-index: 1;
-  display: inline-block;      /* para que los efectos de sombra se apliquen al texto */
-  color: #ffffff;               /* color de letra original */
-  font-family: inherit;
-  font-size: 1.2rem;
     }
-
     .overlay {
   position: fixed;      /* cubre toda la ventana sin afectar el flujo */
   top: 0;
@@ -123,18 +36,103 @@ main,header,img,.separador .contenedor {
   position: relative;
   z-index: 1;
 }
+    header {   
+    padding: 1px;  
+    display: flex;  
+    justify-content: space-between;  
+    align-items: center; 
+    height: 600px;
+    background-color: var(--color-fuerte); 
+    } 
+    /* Estructura y encabezado  
+    header h1 {  
+    font-family: 'Pacifico', cursive;  
+    color: #f3f9ff;  
+    margin: center;
+    padding: center;
+    }
 
+}*/ 
+/* Contenedor principal para centrar el título y separar secciones */
+.contenedor {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  /* Altura ficticia para demostrar el borde inferior; ajusta según tu diseño real */
+  min-height: 70vh;
+  justify-content: flex-end; /* Empuja el contenido hacia el borde inferior del contenedor */
+}
+
+
+/* Título centrado con margen superior para enfatizar */
+
+
+h2{
+        position: relative;
+      z-index: 1;
+    color:#a365e9;
+}
+h1{
+        position: relative;
+      z-index: 1;
+    color:
+    #88ff63;
+}
+h3{
+        position: relative;
+      z-index: 1;
+  display: inline-block;      /* para que los efectos de sombra se apliquen al texto */
+  color: #ffffff;               /* color de letra original */
+  font-family: inherit;
+  font-size: 1.2rem;
+    }
+
+/* Separador horizontal que actúa como marco entre el h1 y el contenido */
+.separador {
+  width: 100%;
+  max-width: 600px;
+  height: 2px;
+  margin: 0 auto 40px auto; /* centra la línea y le da espacio inferior */
+  border: none;
+  background: #fafcff; /* color gris neutro; ajusta a tu paleta */
+  border-radius: 2px;
+}
+
+/* Secciones separadas para claridad */
+
+
+/* Opcional: estilizar párrafos dentro de las secciones para mejor legibilidad */
 .intro p{
   font-size: 1rem;
   line-height: 1.6;
   color: #ffffff;
   position: relative;
   z-index: 1;
-  
 }
 
+    .intro{  
+      font-family: 'Pacifico', cursive;  
+      color: #9782f3;  
+      text-align: center;
+      
+    }  
 
-    
+
+   .titulo-seccion{
+      text-align: center;
+      color: #f3f9ff;
+      color: var(--color-acento);  
+      margin-top: 40px;
+      margin-bottom: 20px;
+      font-size: 2.5rem;
+      line-height: 1.2;
+      font-family: 'Pacifico', Georgia, 'Times New Roman', Times, serif;
+      position: relative;
+      z-index: 1;
+ }  
+ 
 
      /* Imagen de perfil */  
 .logo-container {
@@ -165,12 +163,16 @@ border-radius: 50%;
 display: inline-block;
 width: 50px;
 height: 50px;
-background-image: url('imagenes/logo_de_empresa_nube_blanca.jpeg');
+background-image: url('../assets/images/logo_de_empresa_nube_blanca.jpeg');
 background-size: contain;
 background-repeat: no-repeat;
 background-position: center;
 transform-origin: center center;
 transition: transform 0.6s ease;
+}
+
+:root {
+  --ancho-panel: 230px; /* ancho del panel lateral */
 }
 
 /* Panel lateral deslizante */
@@ -190,14 +192,24 @@ transition: transform 0.6s ease;
 .menu-lateral.open {
   transform: translateX(0);
 }
+
+.ul{
+  color: #ffffff;
+  font-size: 1rem;
+  line-height: 1.6;
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
+  
+}
 /* Ejemplo de estilos (agrega en tu CSS existente) */
 #opciones-salidas[hidden] { display: none; }
 #opciones-salidas:not([hidden]) { display: block; }
 
-
-
-
 </style>
+<link rel="stylesheet" href="../assets/css/responsive.css">
 <body>
     <div class="overlay"></div>
     <div id="page-wrap"></div>
@@ -210,8 +222,8 @@ transition: transform 0.6s ease;
   aria-controls="menu-lateral"  
   style="border: none; padding: 10px 15px; border-radius: 8px;">  
   <span class="opcion" aria-label="nombre de boton"></span>  
-  <span class="logoo" aria-label="Logo dentro del botón"></span>  
-  <p style="color:  #0075a3;">menu</p>
+  <span class="logoo" aria-label="Logo dentro del botón"></span>
+  <p style="color: #0075a3;">menu</p> 
 </button>  
 
 <nav  
@@ -221,14 +233,14 @@ transition: transform 0.6s ease;
   aria-hidden="true"  
   hidden  
 >  
-  <!-- Submenú de Salidas (desplegable) -->  
-
   <!-- Resto del menú -->  
   <ul class="menu-list" style="list-style: none; padding: 0; margin: 0;">  
-    <li><a href="index.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Quienes somos</a></li>  
+    <li><a href="../index.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Quienes somos</a></li>  
     <li><a href="Galeria.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Galería</a></li>  
     <li><a href="contacto.html" class="menu-item" style="display: block; padding: 10px 12px; color:#333; text-decoration: none;">Contacto</a></li>  
-  <div id="sub-menu-salidas" class="sub-menu-salidas" style="padding: 0; margin: 0;">
+
+      <!-- Submenú de Salidas (desplegable) -->  
+    <div id="sub-menu-salidas" class="sub-menu-salidas" style="display: block; padding: 0px 0px; color:#333; text-decoration: none;">
   <button
     type="button"
     id="btn-salidas"
@@ -241,17 +253,17 @@ transition: transform 0.6s ease;
   <!-- Opciones de salida (ocultas por defecto) -->
   <div id="opciones-salidas" aria-label="Opciones de salida" hidden style="padding-left: 16px;">
     <!-- Opción A: Champaquí (enlace directo a otra página) -->
-<a href="champaqui.html" onclick="cerrar();" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color: #9782f3;">
+<a href="champaqui.html" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color: #9782f3;">
   Salida para Champaquí
 </a>
 
     <!-- Opción B: Los Gigantes (enlace directo a otra página) -->
-<a href="los_gigante.html" onclick="cerrar();" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color: #9782f3;">
+<a href="los_gigante.html" class="salida-link" style="display: block; width: 100%; padding: 10px 12px; text-align: left; text-decoration: none; color: #9782f3;">
   Salida para Los Gigantes
 </a>
   </div>
 </div>
-  </ul>  
+  </ul>
   <div class="panel-content" aria-label="Contenido del panel" style="margin-top: 20px;">  
     
     <!-- contenido adicional opcional -->  
@@ -259,6 +271,8 @@ transition: transform 0.6s ease;
   <!-- Secciones dentro de la misma página (anclas) -->  
  <!-- Sección: Salida para Champaquí -->
 </nav>  
+
+
 
 <script>
 (function () {
@@ -404,65 +418,94 @@ transition: transform 0.6s ease;
   };
 })();
 </script>
-
+<script src="../assets/js/site.js"></script>
 
 <header class="site-header">
-  <div class="logo-container">
-    <img src="imagenes/logo_de_empresa_nube_blanca.jpeg" alt="Logo de la empresa" class="logo" />
-  </div>
+  <div class="logo-container"> 
+    <img src="../assets/images/logo_de_empresa_nube_blanca.jpeg" alt="Logo de la empresa" class="logo"> 
+ </div>
 </header>
 
+<main class="contenedor salida-page">
+  <header class="salida-header">
+    <span class="salida-eyebrow">Salida de trekking</span>
+    <h1>Mogote Express</h1>
+    <p>Trekking de 1 día por Los Gigantes, con ascenso al Cerro Mogote, guía profesional y equipo de seguridad.</p>
+    <div class="salida-resumen" aria-label="Resumen de la salida">
+      <span><strong>1 día</strong>Duración</span>
+      <span><strong>Trekking</strong>Modalidad</span>
+      <span><strong>Media</strong>Exigencia física</span>
+    </div>
+  </header>
 
-<h1>Champaqui clásico</h1>
+  <section class="detalle-salida">
+    <h2>Detalles</h2>
+    <ul>
+      <li><strong>Lugar</strong>: Los Gigantes – Cerro Mogote (Córdoba, Argentina)</li>
+      <li><strong>Duración</strong>: 1 día</li>
+      <li><strong>Modalidad</strong>: Trekking</li>
+      <li><strong>Dificultad Técnica</strong>: fácil</li>
+      <li><strong>Exigencia Física</strong>: media</li>
+    </ul>
+  </section>
 
-<H2>Día 1: Recepción y Trekking hacia el Refugio</H2>
-	<h3>•   Encuentro en Villa Alpina a las 10:00 hs.</h3>
-	<h3>•   Trekking de ~13 km (6–7 h) hasta el refugio (2 200 msnm).</h3>
-    <h3>•   Almuerzo volante durante el sendero.</h3>
-	<h3>•	Arribo al refugio entre 17 y 18 hs.</h3>
-	<h3>•	Merienda y cena en el refugio.</h3>
+  <section class="detalle-salida">
+    <h2>Itinerario</h2>
+    <ul>
+      <li>Encuentro en Casas Nuevas 09:00 hs.</li>
+      <li>Ascenso por la senda cuesta de perro hasta la cima del Cerro Mogote.</li>
+      <li>Trekking total aproximado: 12 km ida y vuelta.</li>
+      <li>Breve parada en la cumbre para disfrutar del paisaje y tomar fotografías.</li>
+      <li>Descenso por la misma senda hasta el punto de inicio, finalizando la actividad alrededor de las 17:00 hs.</li>
+    </ul>
+  </section>
 
-<hr class="separador" aria-label="Separador entre título y contenido" />
+  <section class="detalle-salida">
+    <h2>Servicios incluidos</h2>
+    <ul>
+      <li>Equipo de seguridad completo: contamos con cuerdas y materiales necesarios para el ascenso al Mogote, por si fueran requeridos en algún tramo.</li>
+      <li>Guía profesional durante toda la actividad.</li>
+      <li>Incluye picada serrana que se compartirá en cumbre si hay un clima adecuado. No incluye traslado.</li>
+      <li>Los gigantes cumbre en mogote y cajones de achala.</li>
+    </ul>
+  </section>
 
-<h2>Día 2: Ascenso al Cerro Champaquí</h2>
-	<h3>•	Desayuno en el refugio y salida temprana.</h3>
-	<h3>•	Trekking de ~12 km (ida y vuelta, 6 h) hasta la cumbre del Cerro Champaquí (2 790 msnm).</h3>
-	<h3>•	Almuerzo en cumbre o en ruta, según condiciones climáticas.</h3>
-	<h3>•	Regreso al refugio; merienda y cena.</h3>
+  <section class="detalle-salida">
+    <h2>Día 1</h2>
+    <h3>Ascenso por sendero Cuesta del perro y Cumbre del Mogote</h3>
+    <ul>
+      <li>Encuentro en Casa Nuevas a las 09:00 hs.</li>
+      <li>Ascenso por el sendero Cuesta del perro hasta llegar a la base del mogote donde armaremos campamento.</li>
+      <li>Trekking aproximado: 6–7 km hasta campamento.</li>
+      <li>Por la tarde, salida hacia la cumbre del Mogote para disfrutar del atardecer y las vistas panorámicas.</li>
+      <li>Finalización de la actividad del día: 18:00 hs aprox.</li>
+      <li>Regreso al área de acampe, donde cenaremos un guiso.</li>
+    </ul>
+  </section>
 
-<hr class="separador" aria-label="Separador entre título y contenido" />
-<h2>Día 3: Regreso a Villa Alpina</h2>
-	<h3>•	Desayuno en el refugio.</h3>
-	<h3>•	Trekking de ~13 km (6 h) de descenso hasta Villa Alpina.</h3>
-	<h3>•	Almuerzo volante en marcha.</h3>
-	<h3>•	Finalización de la actividad en Villa Alpina alrededor de las 15:00 hs.</h3>
+  <section class="detalle-salida">
+    <h2>Día 2</h2>
+    <h3>Trekking hasta Los Cajones de Achala y regreso por sendero norte</h3>
+    <ul>
+      <li>Desayuno en el campamento.</li>
+      <li>Salida hacia Los Cajones, recorriendo parte del entorno de Los Gigantes.</li>
+      <li>Descenso por la sendero norte hasta Casa Nuevas, punto de inicio.</li>
+      <li>Trekking total aproximado del día: 11 km ida y vuelta.</li>
+      <li>Finalización de la actividad alrededor de las 17:00 hs.</li>
+    </ul>
+  </section>
 
-<hr class="separador" aria-label="Separador entre título y contenido" />
-<h2>Servicios Incluidos</h2>
-	<h3>•	Refugio de montaña tipo cabaña con baño, duchas y agua caliente las 24 hs.</h3>
-
-<h2>régimen de Comidas</h2>
-	<h3>•	Desayunos y meriendas: té, mate cocido, café, pan y dulce casero.</h3>
-	<h3>•	Almuerzo y cena: platos calientes en el refugio.</h3>
-	<h3>•	Dietas especiales (vegetariano, celíaco, etc.) sin costo extra.</h3>
-
-<h2> del Trekking</h2>
-	<h3>•	$300.000.- (valor sujeto a cambios, reserva y congela el precio)</h3>
-	<h3>•	Porteo de mochilas: $50 000</h3>
-	<h3>•	incluye traslado de villa general belgrano a villa alpina con un costo de 45.000 por persona </h3>
-
-
-<h2>Reservas</h2>
-	<h3>•	Se realizan con el 50% del valor de la excursión Alias:a definir </h3>
-
-<h2>Importante</h2>
-	<h3>•	El total del valor de la expedición debe estar cancelado al menos 48 hs antes del inicio.</h3>
-	<h3>•	En caso de no presentarse, se retendrá la seña y se evaluará la situación particular.</h3>
-	<h3>•	Cualquier gasto ocasionado por abandono voluntario o forzado de la expedición será asumido por el pasajero</h3>
-
+  <section class="detalle-salida">
+    <h2>Servicios Incluidos (continuación)</h2>
+    <ul>
+      <li>Equipo de seguridad completo: cuerdas y materiales necesarios para el ascenso al Mogote, si fueran requeridos.</li>
+      <li>Equipo de cocina y cena para el campamento.</li>
+      <li>Guía profesional durante toda la actividad.</li>
+    </ul>
+  </section>
+</main>
+ 
 </body>
+</header>
 <footer><p>Copyright 2025 Emir Alcorta
 Todos los derechos reservados.</p></footer>
-</head>
-</html>
-
