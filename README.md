@@ -17,8 +17,8 @@ Sitio estático responsive para GitHub Pages.
 2. En GitHub, abrir **Settings > Pages**.
 3. Seleccionar **Deploy from a branch**.
 4. Elegir `main` y carpeta `/ (root)`.
-5. Abrir la URL `https://not-tofi.github.io/nubes_blancas/`.
+5. Abrir la URL `https://nubesblancas.site/`.
 
-## Dominio personalizado futuro
+## Dominio personalizado
 
-Cuando tengas el dominio, crear un archivo `CNAME` con el dominio exacto y configurar el DNS del proveedor. Hasta entonces, no agregar `CNAME` para que la URL estándar de GitHub Pages siga funcionando.
+El archivo `CNAME` contiene `nubesblancas.site`. Configurar en el proveedor del dominio los registros DNS requeridos por GitHub Pages y después activar `nubesblancas.site` como dominio personalizado en **Settings > Pages**.
